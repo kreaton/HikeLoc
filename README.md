@@ -79,6 +79,10 @@ The version is `Major.Minor.Build`. Major and minor are set by hand in `Director
 - State (sightings, settings, key) is kept in `localStorage`.
 - Leaflet 1.9.4 is vendored in `wwwroot/lib/leaflet` so it is available offline.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
